@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Elopement Package",
+    "subtitle": "Intimate celebrations for up to 20 guests",
+    "image": "/gallery/gallery1.jpg",
+    "button": "Contact us"
+  },
+  {
+    "id": 2,
+    "title": "January 2026 Elopement Package",
+    "subtitle": "Special summer package with garden ceremony",
+    "image": "/gallery/gallery2.jpg",
+    "button": "Contact us"
+  },
+  {
+    "id": 3,
+    "title": "2026 Inclusive Packages",
+    "subtitle": "Complete wedding solution for 50-200 guests",
+    "image": "/gallery/gallery3.jpg",
+    "button": "Contact us"
+  }
+]

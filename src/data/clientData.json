@@ -1,0 +1,43 @@
+{
+  "business": {
+    "name": "Come Alive Events",
+    "tagline": "You Dream It - I Plan It Perfectly!",
+    "area": "Johannesburg",
+    "middleSectionHeader": "Make your Event Come Alive with Beauty and Class.",
+    "email": "info@comealiveevents.co.za",
+    "phone": "+27 65 9709830",
+    "address": "Airpot Royal Guest House",
+    "logo": "/media/logo.jpg"
+  },
+  "hero": {
+    "title": "A wedding venue as extraordinary as your story, right here in Johannesburg.",
+    "image": "/media/hero-image.jpg"
+  },
+  "navigation": {
+    "left": ["Home", "About", "Venue"],
+    "right": ["Gallery", "Contact Us"]
+  },
+  "social": [
+    {
+      "platform": "instagram",
+      "handle": "comealive_events"
+    },
+    {
+      "platform": "facebook",
+      "handle": "comealiveevents"
+    },
+    {
+      "platform": "whatsapp",
+      "handle": "27659709830"
+    }
+  ],
+  "packages": {
+    "title": "Packages to Suit Every Celebration",
+    "subtitle": "View our 2025/2026 wedding packages"
+  },
+  "footer": {
+    "title": "Let's Tie the Knot Together",
+    "downloadText": "Download our 2025 & 2026 wedding packages",
+    "services": ["Home", "About", "Venue", "Gallery", "Contact Us"]
+  }
+}

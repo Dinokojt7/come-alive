@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Venue Booking",
+    "subtitle": "Exclusive use of our elegant spaces",
+    "image": "/gallery/venue-booking.jpg",
+    "description": "Full-day access to indoor and outdoor venues with setup and breakdown included."
+  },
+  {
+    "id": 2,
+    "title": "Catering Services",
+    "subtitle": "Gourmet dining experiences",
+    "image": "/gallery/catering.jpg",
+    "description": "Custom menus prepared by our executive chef with premium local ingredients."
+  },
+  {
+    "id": 3,
+    "title": "Event Planning",
+    "subtitle": "Stress-free coordination",
+    "image": "/gallery/planning.jpg",
+    "description": "End-to-end wedding planning from concept to execution with dedicated coordinator."
+  },
+  {
+    "id": 4,
+    "title": "Decoration",
+    "subtitle": "Transformative venue styling",
+    "image": "/gallery/decoration.jpg",
+    "description": "Custom floral arrangements, lighting, and decor to match your wedding theme."
+  }
+]

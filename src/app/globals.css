@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #8b4513;
+    --color-secondary: #f5f5f5;
+    --color-accent: #d4af37;
+    --color-text-primary: #1f2937;
+    --color-text-secondary: #6b7280;
+    --color-text-light: #ffffff;
+
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Poppins", sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-text-primary);
+    background-color: white;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+
+  /* Dynamic color filter for icons */
+  .icon-primary {
+    filter: invert(11%) sepia(62%) saturate(4114%) hue-rotate(340deg)
+      brightness(90%) contrast(90%);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-full px-6 py-3 font-medium transition-all duration-300;
+    background-color: var(--color-primary);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background-color: color-mix(in srgb, var(--color-primary) 90%, black);
+  }
+
+  .btn-secondary {
+    @apply rounded-full px-6 py-3 font-medium transition-all duration-300;
+    background-color: white;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: white;
+  }
+}
